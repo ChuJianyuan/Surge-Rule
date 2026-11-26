@@ -1,0 +1,10 @@
+NAME: AI Process Rules 规则集
+UPDATED: 2026-11-26
+TOTAL: 6
+>>> [PROCESS-NAME] 进程匹配
+PROCESS-NAME,/Applications/Antigravity.app/,include-children
+PROCESS-NAME,/Applications/ChatGPT.app/,include-children
+PROCESS-NAME,/Applications/Claude.app/,include-children
+PROCESS-NAME,/Users/chujianyuan/.local/share/claude/,include-children
+PROCESS-NAME,”/Users/chujianyuan/Applications/Claude Code URL”,include-children
+PROCESS-NAME,”/Users/chujianyuan/Library/Application Support/Claude/”,include-children
