@@ -5,7 +5,7 @@ TOTAL: 6
 PROCESS-NAME,/Applications/Antigravity.app/,include-children
 PROCESS-NAME,/Applications/ChatGPT.app/,include-children
 PROCESS-NAME,/Applications/Claude.app/,include-children
+PROCESS-NAME,/Users/chujianyuan/Applications/Antigravity 中文.app/,include-children
 PROCESS-NAME,/Users/chujianyuan/.local/share/claude/,include-children
 PROCESS-NAME,”/Users/chujianyuan/Applications/Claude Code URL”,include-children
 PROCESS-NAME,”/Users/chujianyuan/Library/Application Support/Claude/”,include-children
-PROCESS-NAME,/Users/chujianyuan/Applications/Antigravity 中文.app/,include-children
