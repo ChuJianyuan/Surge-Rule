@@ -20,6 +20,3 @@ DOMAIN-KEYWORD,stripe
 
 >>> [IP-ASN] 自治系统编号
 IP-ASN,20473,no-resolve
-
->>> [DEST-PORT] 目标端口
-DEST-PORT,123
