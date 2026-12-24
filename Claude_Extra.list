@@ -23,6 +23,7 @@ DOMAIN,time.aws.com
 DOMAIN,time.amazonaws.cn
 DOMAIN,ntp.ubuntu.com
 DOMAIN,time.windows.com
+DOMAIN,challenges.cloudflare.com
 
 # Google
 DOMAIN,time.google.com
