@@ -1,0 +1,33 @@
+# NAME: NTP DomainSet (for Surge [Host])
+# DESC: 拦截会命中 Apple_domain-set / direct.txt / *.cn 的 NTP 域名，强制走海外 DoH
+
+# Apple NTP（覆盖 Apple_domain-set 中的 .apple.com）
+time.apple.com
+time.asia.apple.com
+time.euro.apple.com
+
+# NTP Pool & 公共时间（覆盖 direct.txt）
+.cn.pool.ntp.org
+time.hko.hk
+
+# 国内常见 NTP（覆盖 direct.txt 与 *.cn）
+time.amazonaws.cn
+ntp.aliyun.com
+ntp1.aliyun.com
+ntp2.aliyun.com
+ntp3.aliyun.com
+ntp4.aliyun.com
+ntp5.aliyun.com
+ntp6.aliyun.com
+ntp7.aliyun.com
+ntp.tencent.com
+ntp1.tencent.com
+ntp2.tencent.com
+ntp3.tencent.com
+ntp4.tencent.com
+ntp5.tencent.com
+time.izatcloud.net
+time.xtracloud.net
+.ntp.neu.edu.cn
+.ntp.ntsc.ac.cn
+.ntp.org.cn
