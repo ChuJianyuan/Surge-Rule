@@ -130,3 +130,16 @@ DOMAIN-SUFFIX,ntp2.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
 DOMAIN-SUFFIX,ntp1.wakwak.com
 DOMAIN-SUFFIX,ntp2.wakwak.com
+
+# >>> 2026.12 补充（KYC / 人机验证 / Intercom / Fathom / FCM / Segment / 关联 GCP IP 段）
+DOMAIN-SUFFIX,yoti.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,fcmtoken.googleapis.com
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercom-messenger.com
+DOMAIN-SUFFIX,usefathom.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segment.com
+IP-CIDR,34.8.0.0/16,no-resolve
+IP-CIDR,153.61.208.0/20,no-resolve
+IP-CIDR,153.61.224.0/22,no-resolve
