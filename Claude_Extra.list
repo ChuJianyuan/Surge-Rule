@@ -16,6 +16,11 @@ DEST-PORT,4460
 DOMAIN,time.apple.com
 DOMAIN,time.asia.apple.com
 DOMAIN,time.euro.apple.com
+DOMAIN,time-ios.apple.com
+DOMAIN,time-macos.apple.com
+DOMAIN,time.g.aaplimg.com
+DOMAIN,time-ios.g.aaplimg.com
+DOMAIN,time-osx.g.aaplimg.com
 
 # Cloudflare / AWS / Ubuntu / Windows
 DOMAIN,time.cloudflare.com
